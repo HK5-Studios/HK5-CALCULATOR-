@@ -1,0 +1,22 @@
+HK5 CALCULATOR V5.0
+
+HK5 PERSONAL USE LICENSE
+
+Copyright © 2026 HK5.
+
+PERMITTED:
+
+- Downloading and using the calculator for personal purposes.
+- Studying how the program works.
+
+NOT PERMITTED WITHOUT WRITTEN PERMISSION:
+
+- Reselling or redistributing the original package.
+- Claiming the original software as your own.
+- Publishing modified versions as official HK5 releases.
+
+This license is a basic project license draft, not a substitute for legal advice.
+
+Developer: HK5
+Product: HK5 CALCULATOR
+Version: 5.0
